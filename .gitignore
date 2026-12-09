@@ -1,0 +1,18 @@
+# Vivado derleme, onbellek ve simulasyon klasorleri
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+
+# Log, journal ve gecici dosyalar
+*.jou
+*.log
+*.str
+*.dmp
+*.wdb
+*.pb
+webtalk*
+vivado*.backup.*
